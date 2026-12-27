@@ -1,0 +1,54 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+my_env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.yaml
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CrewAI local storage
+.crewai/
+.chroma/
+chroma_db/
+memory/
+
+# Logs
+*.log
+logs/
+
+# Build files
+build/
+dist/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+.theia/
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
