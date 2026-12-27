@@ -1,0 +1,7 @@
+crewai[tools]
+python-dotenv
+openai
+pydantic
+requests
+jupyter
+ipykernel
